@@ -112,6 +112,28 @@ To ensure maximum resilience against electromagnetic interference (EMI/EMP), pow
 * **Hot-Swappable Mechanical Limbs:** Because motors, batteries, and compute reside inside the Torso Citadel, damaged or mission-specific limbs can be detached and replaced in minutes via a locking bayonet collar without recalibrating central electronics.
 * **Self-Aligning Interface Couplers:** The shoulder and hip interfaces integrate mechanical T-slot tendon couplers, dry-break fluid/gas quick-disconnects for the PEEK core, and dust-tolerant expanded-beam optical connectors for the POF-FBG Smart Skin.
 ### 9. Passive RFID Component & Payload Identification (Optically Isolated)
+### 10. Structural Radial-Sector ("Wheel-Profile") Flexible Battery & TENG Rods
+
+To eliminate rigid, heavy battery packs in flexible limbs, articulated channels, and wearable joints without compromising agility, BioFrame integrates load-bearing, flexible tubular energy-storage and harvesting rods directly inside the hollow bone cavities and sliding outer shells:
+
+```text
+Cross-Section (Top-Down "Wheel-Profile" Geometry):
+
+            _.-""""-._
+          .' \  |  / '.
+         /  \ \ | / /  \      <-- Outer Protective Elastomer / Dielectric Sheath
+
+        |----( C/C )----|     <-- Neutral-Axis Carbon-Carbon (C/C) Core (Current Collector)
+         \  / / | \ \  /      <-- Wedge-Shaped Active Sectors (Anode / Solid Electrolyte / Cathode)
+          '._/  |  \_.'
+             '-....-'
+```
+
+* **Neutral-Axis C/C Core:** A flexible Carbon-Carbon (C/C) composite rod runs directly down the geometric center neutral axis, acting simultaneously as a structural spine and primary current collector without experiencing longitudinal tension, compression, or metal fatigue during thousands of flex cycles.
+* **Wedge-Shaped Radial Sectors (Zero Delamination):** Because volumetric space increases quadratically toward the outer circumference ($A = \pi r^2$), outward-flaring porous carbon/active sectors (Anode / Solid Electrolyte / Cathode) maximize ion-storage capacity near the outer wall while funneling electron flow efficiently into the narrow inner tips contacting the central core. Unlike conventional rolled cylindrical cells that buckle and delaminate when bent, compliant micro-gaps between sectors allow outer-radius wedges to fan slightly open while inner-radius wedges compress softly during flexion.
+* **Integrated Triboelectric Friction Harvesting (TENG):** Thin, flexible dielectric/elastomer slip-layers (such as PTFE or silicone) separate adjacent radial sectors. Every time the limb bends or flexes during movement, micro-sliding and contact-compression between the wedge faces generate triboelectric charges—harvesting mechanical friction directly into the porous carbon storage matrix without external wiring.
+* **Sliding-Shell & 3-Stage Joint Synergy:** Housed within BioFrame's hollow bone cavities and sliding outer shells, the battery rods are decoupled from longitudinal stretching. Combined with 3-stage segmented joint bending (~40–45° per stage) and parallel dual/2x2 routing, bend radii remain gentle and peak electrical draw per rod is halved—preventing localized heating beneath the Kapton/PGS tactile isolation layer.
+* **Localized High-Current Actuation:** Serving simultaneously as a compliant structural member, a kinetic friction harvester, and a distributed supercapacitor/battery bank, the rod supplies millisecond high-current release pulses straight to local 0-Watt magnetic wedge locks, EPM coils, and optical sensors—eliminating heavy copper power harnesses across moving joints and keeping the central Torso Citadel's Faraday shield unbreached.
 
 To support rapid hot-swapping of limbs, footwear, lock cartridges, and external payloads without manual recalibration or vulnerable exposed electrical contacts, BioFrame integrates battery-free, ruggedized UHF/HF RFID tags across modular hardware interfaces:
 
