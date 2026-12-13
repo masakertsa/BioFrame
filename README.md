@@ -207,7 +207,7 @@ flowchart LR
     style Conv fill:#fef2f2,stroke:#dc2626,stroke-width:2px,color:#0f172a
     style Bio fill:#f0fdf4,stroke:#16a34a,stroke-width:2px,color:#0f172a
     style Pin fill:#fee2e2,stroke:#b91c1c,stroke-width:2px,color:#7f1d1d
-
+```
 
 • Incremental Angle & Load Distribution: Adjacent joint blocks overlap via an angular skirt, sharing bending, shear, and lateral twisting forces across multiple stages instead of overloading a single axle pin. Limiting each stage to 35–45° sharply reduces Capstan friction and extends tendon fatigue life.
 • Field-Replaceable Lock Cartridges: Each corner of the 2x2 matrix sits inside a modular titanium cassette bolted to the outer frame, allowing fast field swaps without tearing down the limb.
