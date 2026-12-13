@@ -186,12 +186,35 @@ In the 2,500 kg class, dynamic peak loads during walking or heavy lifting reach 
 * **2:1 / 3:1 Pulley Reduction:** Integrated low-friction sheaves immediately above the 2x2 locks reduce tension requirements on the torso-mounted parallel BLDC winches, enabling rapid movement without oversized motors.
 * **0-Watt Precision Hold:** When positioning heavy beams or debris, the operator can release controls at any moment; the 2x2 matrix locks instantly at 0 Watts, holding multi-ton payloads steady without hydraulic drift or power draw.
 
-### 2. Segmented Bending (Multi-Stage Joint Articulation)
+### 2. Segmented Overlapping Joint Architecture & Ductile Fe–C/C–PEEK Friction Composite
 
-To prevent excessive Capstan friction and structural shear during deep joint flexion (up to 140°), major joints are divided into 3 to 4 sequential articulated segments:
+Unlike conventional robots that concentrate 120–140° of flexion and multi-ton shear loads onto a single vulnerable pin joint, BioFrame distributes articulation across 3 to 4 mechanically overlapping block segments (35–45° per stage):
 
-* **Incremental Angle Distribution:** Rather than bending 140° around a single pin, each mechanically linked segment bends only 35–45°, dramatically lowering localized tendon stress and heat buildup.
-* **Field-Replaceable Lock Cartridges:** Each corner of the 2x2 matrix is housed in a modular titanium cassette bolted to the outer frame, allowing rapid field replacement without disassembling the limb.
+```mermaid
+flowchart LR
+    subgraph Conv ["⚠️ Conventional Single-Pin Joint"]
+        direction TB
+        C1["Upper Limb"] -- "120–140° sharp bend<br>High shear & tendon stress" --> Pin(("● Single Pin<br>(Failure Point)"))
+        Pin --> C2["Lower Limb"]
+    end
+
+    subgraph Bio ["✅ BioFrame Overlapping Segmented Joint"]
+        direction TB
+        B1["Stage 1 (35–45°)<br>Overlapping Skirt"] -- "Shares torsion & shear" --> B2["Stage 2 (35–45°)<br>Overlapping Skirt"]
+        B2 -- "Low Capstan friction" --> B3["Stage 3 (35–45°)<br>Overlapping Skirt"]
+    end
+
+    style Conv fill:#fef2f2,stroke:#dc2626,stroke-width:2px,color:#0f172a
+    style Bio fill:#f0fdf4,stroke:#16a34a,stroke-width:2px,color:#0f172a
+    style Pin fill:#fee2e2,stroke:#b91c1c,stroke-width:2px,color:#7f1d1d
+
+
+• Incremental Angle & Load Distribution: Adjacent joint blocks overlap via an angular skirt, sharing bending, shear, and lateral twisting forces across multiple stages instead of overloading a single axle pin. Limiting each stage to 35–45° sharply reduces Capstan friction and extends tendon fatigue life.
+• Field-Replaceable Lock Cartridges: Each corner of the 2x2 matrix sits inside a modular titanium cassette bolted to the outer frame, allowing fast field swaps without tearing down the limb.
+• Ductile Porous Iron + C/C + PEEK Tribological Composite: High-contact overlapping joint interfaces and 0-Watt wedge lock jaws use a custom Ni/Co-free ductile Metal-Matrix/Polymer Composite:
+	1. Electrolytic Porous Iron Matrix: Acid- and electro-refined pure iron (> 99.95%) sintered into an open-cell porous scaffold for high compressive strength, thermal conductivity, and magnetic responsiveness.
+	2. Carbon-Carbon (C/C) Chopped Reinforcement: Dispersed C/C particles inside the porous iron prevent galling, lower mass, and stabilize high-load friction.
+	3. Tough PEEK Binder Infusion: Melt-infused PEEK seals the porous iron against corrosion while adding micro-elastic compliance—maximizing real contact area under wedge pressure, eliminating stick-slip chatter, and enabling smooth micro-slippage during extreme impact spikes.
 
 ### 3. Cockpit Architecture: Fixed Monocoque Spine & Forward-Tilting Canopy
 
