@@ -320,16 +320,24 @@ While BioFrame is currently in the core mechanical and physics validation phase,
 * **Handheld Contact-Sonar & GPR Geological Probe:** Utilizing a dry-coupled ultrasonic transducer and high-frequency Ground Penetrating Radar (GPR), BioFrame grasps a wireless handheld probe with its 0-Watt locking hand. The vibration-free mechanical hold allows clean subsurface acoustic mapping of rock density, fractures, ore veins, and water-ice pockets, transmitting telemetry optically through the palm interface.
 * **GPS-Denied & Radiation-Resilient Autonomy:** The Faraday-shielded Torso Citadel, Chip-Scale Atomic Clock (CSAC), and 5D quartz immutable memory ensure deterministic operation and self-recovery during solar storms and communication blackouts.
 
-### 2. Terrestrial Extreme Environments & Disaster Response
+### 2. Dual-Mode EVA & Emergency Repair Crew (Telepresence + Imitation Learning)
+
+Whether a mission profile favors human teleoperation or autonomous AI crew members, BioFrame's optical tactile sensing bridges both paradigms without forcing an either/or architectural choice:
+
+- **Tactile Telepresence (Blind-Spot & Zero-G Repair):** During external spacecraft or lunar station repairs—where harsh shadows, glare, or dust blind standard cameras—operators inside a pressurized habitat can remotely control BioFrame via haptic gloves. The POF-FBG Smart Skin streams real-time pressure, slip, and thread-engagement feedback directly to the human pilot's fingertips.
+- **Co-Pilot Imitation Learning:** Whenever a human operator teleoperates the frame, the onboard AI rides along passively—recording synchronized kinematics alongside high-resolution fiber-optic tactile forces. By learning the exact physical "feel" of delicate assembly and repair tasks, the local diagnostic databank continuously expands, enabling BioFrame to execute identical emergency repairs autonomously during communication blackouts or deep-space latency.
+- **0-Watt Vibration-Free Third Hand:** In microgravity or vacuum, BioFrame locks one limb into a rigid 0-Watt stance to hold damaged panels or conduits steady like a precision vise while the other hand executes fine repairs without motor overheating.
+
+### 3. Terrestrial Extreme Environments & Disaster Response
 * **24/7 Infrastructure & Security Patrol:** Hot-swappable dual-battery bays combined with 0-Watt guard stances enable continuous multi-shift operation with up to 85–90% lower static power draw than conventional humanoids.
 * **Flood, Marine & Hazardous Zone Operations:** Full IP68 submersion capability, breathable pressure-equalization vents, and optional shoulder-integrated CO₂ emergency flotation bladders allow safe deployment in flooded facilities, industrial spills, and off-grid wilderness.
-### 3. Next-Generation Bionics & Prosthetics
+### 4. Next-Generation Bionics & Prosthetics
 * **Scalable Limb Modules:** Downscaling the parametric tendon-and-wedge architecture produces lightweight, silent, high-grip upper- and lower-limb prosthetics with real-time POF-FBG tactile feedback and multi-day battery life.
-### 4. Healthcare & Patient Mobility Assistance
+### 5. Healthcare & Patient Mobility Assistance
 * **Silent "Ninja" Night-Shift Operation:** Equipped with soft indoor elastomer footwear and gearless tendon actuation, BioFrame moves silently through hospital corridors and wards without disturbing resting patients.
 * **0-Watt Rigid Support & Fall Prevention:** During patient transfers (bed-to-chair or assisted walking), the robot engages its hip and leg X-wedge locks into a vibration-free, rock-solid stance—acting as an intelligent, mobile support rail while the active torso counterweight dynamically compensates if a patient leans or stumbles.
 * **Gentle Tactile Contact & Hygiene:** The warm, compliant elastomer Smart Skin distributes grip pressure safely without pinching, while POF-FBG tactile sensors detect subtle shifts in patient balance. Full IP68 sealing allows rapid surface disinfection and quick footwear swaps between rooms.
-### 5. Heavy-Duty Rescue & Casualty Evacuation
+### 6. Heavy-Duty Rescue & Casualty Evacuation
 * **2:1 Block-and-Tackle Tendon Routing:** Swapping in heavy-duty quick-disconnect arms doubles or triples lifting torque via ceramic/titanium pulley routing, allowing the 74 kg frame to lift and hold 80–120 kg casualties or debris at **0 Watts** once locked.
 * **Avian-Inspired Multi-Toe Ground Anchoring:** Quick-change rescue feet feature three long forward toes and a rear hallux spur that conform to rubble, stairs, or slopes and lock rigidly at 0 Watts—dramatically extending the forward tipping lever arm without needing heavy counterweights.
 * **Padded Cradle-Lift Forearms & Parallel Battery Boost:** Wide, warm elastomer-cushioned forearms distribute pressure safely during human extraction, while parallel dual-battery switching delivers peak lifting current before returning to zero-power mechanical hold.
